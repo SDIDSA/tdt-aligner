@@ -1,0 +1,7 @@
+__pycache__/
+data/
+outputs/
+revision/outputs/
+revision/report.*
+*.log
+*.err
